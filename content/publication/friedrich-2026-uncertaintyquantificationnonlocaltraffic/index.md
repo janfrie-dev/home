@@ -6,7 +6,7 @@ authors:
 - Simone Göttlich
 - Elisa Iacomini
 - Fabian Ziegler
-date: '2026-01-01'
+date: '2026-12-08'
 publishDate: '2026-12-08T08:02:45.724660Z'
 publication_types:
 - manuscript
